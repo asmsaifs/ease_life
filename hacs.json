@@ -1,0 +1,6 @@
+{
+  "name": "Ease Life Camera",
+  "content_in_root": true,
+  "homeassistant": "2024.1.0",
+  "render_readme": true
+}

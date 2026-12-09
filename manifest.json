@@ -3,8 +3,9 @@
   "name": "Ease Life Camera",
   "version": "0.3.7",
   "documentation": "https://github.com/asmsaifs/ease_life",
+  "issue_tracker": "https://github.com/asmsaifs/ease_life/issues",
   "dependencies": [],
-  "codeowners": [],
+  "codeowners": ["@asmsaifs"],
   "requirements": ["requests"],
   "iot_class": "cloud_polling",
   "config_flow": true
